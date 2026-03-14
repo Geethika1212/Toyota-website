@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Toyota </title>
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<header class="main-header">
+    <div class="logo">
+        <img src="images\toyota.logo.png" alt="Toyota Logo">
+        <span>TOYOTA</span>
+    </div>
+
+    <nav>
+        <ul>
+            <li>Vehicles ▾</li>
+            <li>Shopping ▾</li>
+            <li>Owners ▾</li>
+        </ul>
+    </nav>
+
+    <div class="user-icon">👤</div>
+</header>
+
+<section class="hero">
+
+<div class="slider">
+
+    <input type="radio" name="slider" id="slide1" checked>
+    <input type="radio" name="slider" id="slide2">
+    <input type="radio" name="slider" id="slide3">
+
+    <div class="slides">
+
+        <div class="slide s1">
+            <img src="images\rav4.avif" alt="2026 RAV4">
+            <div class="content">
+                <h1>2026 RAV4</h1>
+                <p>Experience more, wherever you go.</p>
+                <button>Learn More</button>
+            </div>
+        </div>
+
+        <div class="slide s2">
+            <img src="images\chr.avif" alt="2026 C-HR">
+            <div class="content">
+                <h1>2026 C-HR</h1>
+                <p>Electric thinking. Modern driving.</p>
+                <button>Learn More</button>
+            </div>
+        </div>
+
+        <div class="slide s3">
+            <img src="images\camry.jpg" alt="2026 Camry">
+            <div class="content">
+                <h1>2026 Camry</h1>
+                <p>Power meets elegance.</p>
+                <button>Learn More</button>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="arrows">
+        <label for="slide3" class="prev p1">&#10094;</label>
+        <label for="slide1" class="prev p2">&#10094;</label>
+        <label for="slide2" class="prev p3">&#10094;</label>
+
+        <label for="slide2" class="next n1">&#10095;</label>
+        <label for="slide3" class="next n2">&#10095;</label>
+        <label for="slide1" class="next n3">&#10095;</label>
+    </div>
+
+</div>
+
+</section>
+<script>
+
+setTimeout(function(){
+document.getElementById("slide2").checked = true;
+},5000);
+
+setTimeout(function(){
+document.getElementById("slide3").checked = true;
+},10000);
+
+setTimeout(function(){
+document.getElementById("slide1").checked = true;
+},15000);
+
+setTimeout(function(){
+document.getElementById("slide2").checked = true;
+},20000);
+
+setTimeout(function(){
+document.getElementById("slide3").checked = true;
+},25000);
+
+</script>
+<section class="explore-section">
+<h2>Explore All Vehicles</h2>
+
+<div class="tabs">
+    <span>Cars & Minivan</span>
+    <span>Trucks</span>
+    <span class="active">Crossovers & SUVs</span>
+    <span>Electrified</span>
+    <span>Upcoming Vehicles</span>
+</div>
+
+<div class="explore-slider">
+
+<input type="radio" name="explore" id="exp1" checked>
+<input type="radio" name="explore" id="exp2">
+
+<div class="explore-wrapper">
+
+
+<div class="explore-slide">
+
+<div class="card green">
+<div class="image-box">
+<img src="images\card1.png" alt="RAV4 Plug-in Hybrid">
+</div>
+<div class="details">
+<h4>2025</h4>
+<h3>RAV4 Plug-in Hybrid</h3>
+<p>Energize every adventure, big or small.</p>
+
+<div class="price">
+<h2>$44,815</h2>
+<span>38/94 MPG</span>
+</div>
+
+<div class="buttons">
+<button class="explore-btn">Explore</button>
+<span class="build">Build →</span>
+</div>
+</div>
+</div>
+
+<div class="card blue">
+<div class="image-box">
+<img src="images\card2.png">
+</div>
+<div class="details">
+<h4>2026</h4>
+<h3>bZ</h3>
+<p>Built to move you. Designed to electrify.</p>
+
+<div class="price">
+<h2>$34,900</h2>
+<span>314 miles</span>
+</div>
+
+<div class="buttons">
+<button class="explore-btn">Explore</button>
+<span class="build">Build →</span>
+</div>
+</div>
+</div>
+
+</div>
+
+
+<div class="explore-slide">
+
+<div class="card darkblue">
+<div class="image-box">
+<img src="images\chr.png" alt="C-HR">
+</div>
+<div class="details">
+<h4>2026</h4>
+<h3>C-HR</h3>
+<p>Stylish, savvy, and ready for what’s next.</p>
+
+<div class="price">
+<h2>$37,000</h2>
+<span>287 miles</span>
+</div>
+
+<div class="buttons">
+<button class="explore-btn">Explore</button>
+<span class="build">Build →</span>
+</div>
+</div>
+</div>
+
+<div class="card light" style="color:black;">
+<div class="image-box">
+<img src="images\highlander.png" alt="Highlander">
+</div>
+
+<div class="details" style="color:black;">
+<h4 style="color:black;">2026</h4>
+<h3 style="color:black;">Highlander</h3>
+<p style="color:black;">
+For life’s biggest moments and everything else along the way.
+</p>
+
+<div class="price" style="color:black;">
+<h2 style="color:black;">$45,570</h2>
+<span style="color:black;">21/28 MPG</span>
+</div>
+</div>
+</div>
+
+<div class="buttons">
+<button class="explore-btn">Explore</button>
+<span class="build">Build →</span>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+
+<div class="explore-arrows">
+    <label for="exp1" class="left-arrow">❮</label>
+<label for="exp2" class="right-arrow">❯</label>
+
+</div>
+
+
+
+</div>
+</section>
+<div class="top-links">
+    <a href="https://www.toyota.com/all-vehicles/" class="btn-link primary">Explore All Vehicles</a>
+    <a href="https://www.toyota.com/search-inventory/" class="btn-link secondary">Search Inventory →</a>
+</div>
+
+
+<section class="shopping-tools">
+
+    <h2>Shopping Tools</h2>
+
+    <div class="tools-container">
+
+        <a href="https://www.toyota.com/configurator/?bap_guid=c3ebb0d6-9dee-4214-a9be-ebc37cbcb18d" class="tool">
+            <div class="icon">&#128663; </div>
+            <p>Build & Price</p>
+        </a>
+
+        <a href="https://www.toyota.com/search-inventory/" class="tool">
+            <div class="icon">&#128269; </div>
+            <p>Search Inventory</p>
+        </a>
+
+        <a href="https://www.toyota.com/central/deals-incentives/" class="tool">
+            <div class="icon">&#127915; </div>
+            <p>Special Offers</p>
+        </a>
+
+        <a href="https://www.toyota.com/" class="tool">
+            <div class="icon">&#128205; </div>
+            <p>Find a Dealer</p>
+        </a>
+
+    </div>
+
+<section class="beyond-zero">
+
+    <div class="overlay">
+
+        <div class="logo-text">
+            <img src="images/images.png" alt="Toyota Logo">
+            <span>BEYOND ZERO</span>
+        </div>
+
+        <h1>Drive change your way.</h1>
+
+        <a href="https://www.toyota.com/beyond-zero/" class="explore-link">
+            Explore Beyond Zero
+        </a>
+
+    </div> 
+
+</section>
+
+<style>
+.beyond-zero{
+    background-image:url("https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpQ1wyaMs2z2PuZ2raf0ggDyO2-5cEYTVUW5RZv83N4hd3sU0X");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    height:500px;
+    color:white;
+}
+
+.overlay{
+    padding:60px;
+}
+</style>
+
+<footer class="site-footer">
+
+    <div class="footer-top">
+        <div class="footer-column">
+            <h4>Request a Quote</h4>
+            <h4>Toyota Certified Used Vehicles</h4>
+            <h4>Buy Parts & Accessories</h4>
+        </div>
+        <div class="footer-column">
+            <h4>Hybrid SUVs</h4>
+            <h4>TRD Pro Series</h4>
+            <h4>Nightshade Series</h4>
+            <h4>Gazoo Racing</h4>
+            <h4>All Upcoming Vehicles</h4>
+        </div>
+        <div class="footer-column">
+            <h4>Warning Lights</h4>
+            <h4>Manuals & Warranties</h4>
+            <h4>Manage Payments</h4>
+            <h4>Rent a Toyota</h4>
+        </div>
+        <div class="footer-column">
+            <h4>Partner With Toyota</h4>
+            <h4>Hydrogen Fuel Cell Solutions</h4>
+        </div>
+    </div>
+    <div class="footer-middle">
+        <img src="images\toyota.logo.png" alt="Toyota Logo" class="footer-logo">
+        <span class="footer-brand">TOYOTA</span>
+    </div>
+    <div class="footer-links">
+        <a href="#">Contact Us</a>
+        <a href="#">FAQs</a>
+        <a href="#">Español</a>
+    </div>
+    <p class="footer-note">
+        © 2026 Toyota Motor Sales, U.S.A., Inc. All information applies to U.S. vehicles only.
+    </p>
+    <div class="footer-bottom">
+        <a href="#">Privacy Notice</a> |
+        <a href="#">Legal Terms</a> |
+        <a href="#">Site Map</a>
+    </div>
+</footer>
+</body>
+</html>
